@@ -1,4 +1,4 @@
-import {  React, useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import ContactCard from "./components/ContactCard.jsx";
 import Header from "./components/header.jsx";
 
@@ -18,12 +18,9 @@ const App = () => {
 
   return (
     <>
-      <head>
-      <title>Contacts</title>
-      </head>
       <Header/>
       {contacts.map(each_contact => 
-        (<center><ContactCard
+        (<center key={each_contact.login.uuid}><ContactCard
           avatar={each_contact.picture.large}
           name={each_contact.name.title + " " + each_contact.name.first + " " + each_contact.name.last}
           email={each_contact.email}
