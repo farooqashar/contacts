@@ -9,9 +9,6 @@ const ContactCard = ({ avatar, name, email, age, phone }) => {
 
   return (
     <div className="contact-card">
-      <head>
-        <title>Contacts</title>
-      </head>
       <img src={avatar} alt="avatar" />
       <center>
       <div className="user-details">
